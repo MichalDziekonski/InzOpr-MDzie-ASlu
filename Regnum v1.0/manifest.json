@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Regnum",
+  "version": "1.0",
+  "web_accessible_resources": [
+    {
+      "resources": ["data/tags.json", "data/items.json"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "description": "Prosta wtyczka z dostępem do Wikipedii.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "history"
+  ]
+}
