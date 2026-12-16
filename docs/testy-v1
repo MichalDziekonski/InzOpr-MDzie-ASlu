@@ -1,1 +1,55 @@
 Po odpaleniu skryptu poprzez klikniecie przycisku "szukaj" znajdującego się na wtyczce skrypt odpala stronę i zaczyna wyszukiwanie stron z historii przeglądania (pobiera do 25 stron), z tych stron wyszukuje tagi na podstawie których dobiera polecenia (do 15 tagów). Po wyszukanie na stronie wyświetla polecane 12 artykóły wyśwoetlając Nazwę ilość zgodnych tagów oraz które tagi się dopasowały sporym minusem jest czas działania wtyczki od kliknięcia przycisku do wyświetlenia artykłółów na stronie pozaty tym wtyczka działa bez większych zastrrzeszeń 
+
+Funkcja wyszukiwania artykułów z historii wyszukiwań:
+Funkcja wyszukała artykuły wikipedii:
+
+0: "Bandai Namco Entertainment"
+1: "Cat"
+2: "Characters of the Tekken series"
+3: "Ford Taunus TC"
+4: "Heihachi Mishima"
+5: "Kazuya Mishima"
+6: "Lycoris radiata"
+7: "PlayStation 3"
+8: "Poland"
+9: "Satsuma"
+10: "Tekken 2"
+11: "Tekken 3"
+12: "Tekken 5"
+13: "Tekken 8"
+14: "Tekken Tag Tournament 2"
+
+Artykuły znalezione przez skrypt zgadzają się z realnym stanem historii wyszukiwań znalazło wszystkie artykuły wyszukiwane przez osobę testującą 
+pomijając artykuły wykluczone poprzez konkretne kryteria znajdujące się w kodzie (funkcja działa)
+
+Funkcja wyłuskiwania tagów :
+Tagi zostały wyszukane oto 10 najpopularniejszych z nich: 
+
+0: "Series"
+1: "Published"
+2: "Home"
+3: "Developed"
+4: "Game"
+5: "Fighting"
+6: "Playstation"
+7: "Namco"
+8: "Bandai"​
+9: "Tekken"
+
+Wysukane tagi wydaja się być sensowne patrząc na to jakie artykóły zostały wyszukane w poprzedniej funkcji patrząc po tem że znaczna większość 
+artykułów to gry Bandai Namco do tego bijatyki (funkcja działa)
+
+Polecenie i wyświetlenie 8 artykułów na stronie:
+Artykuły zostały dopasowane na podstawie tagów i polecone na odzielnej stronie w przeglądarce:
+
+0. "Tekken 7" dopasowanie 10/10
+1: "Tekken 4" dopasowanie 9/10
+2: "Tekken 6"​ dopasowanie 9/10
+3: "Battle Stadium D.O.N"​ dopasowanie 8/10
+4: "Bleach Rebirth of Souls"​ dopasowanie 8/10
+5: "Death by Degrees" dopasowanie 8/10
+6: "Digimon Story: Cyber Sleuth" dopasowanie 8/10
+7: "JoJo's Bizarre Adventure: All Star Battle" dopasowanie 8/10
+
+Dopasowania są zgodne z tym czego można tyło się spodziewać są to gry Bandai Namco do tego w większość bijatyki oraz 3 z 8 gier to są gry z serii tekken (funkcja działa)
+
