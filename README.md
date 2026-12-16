@@ -8,3 +8,8 @@ na podstawie znalezionych tagów znajduje artykuły z jak najbardziej zbliżonym
 Poza zakresem:  
 Organizacja współpracy:  
 Odnośniki:  https://fenixmed.labochat.com  https://github.com/MichalDziekonski/InzOpr-MDzie-ASlu  
+
+
+Odpalenie wtyczki i inicjalizacja bazy danych: 
+Po pobraniu plików Regnum v1.0 należy otworzyć przeglądarkę firefox, po załadowaniu się przeglądarki w górnym pasku wyszukiwani należy wpisać "about:debugging" załadowuje się strona debugowania przeglądarki firefox należy przejść z zakładki "Konfiguracja" do zakładki "Ten Firefox" zakładki znajdują się na lewej stronie pod napisem "Debugowanie".
+Po przejściu do tej zakładki należy kliknąć przycisk "Tymczasowo wczytaj dodatek" znajdujący się w podkategorii Rozszerzenia tymczasowe, Po naciśnięciu pojawia się eksplorator plików wyszukujemy miejsce w którym zapisaliśmy folder Regnum v1.0 i wchodzimy w niego, z folderu wybieramy plik "manifest.JSON" w przeglądarce wczytuje się rozszerzenie Regnum dodatek jest już możliwy do użycia w przeglądarce z zakładki z rozszerzeniami. Nie ma potrzeby inicjowania bazy danych z względu na to że wszystkie pliki i informacje poprane przez wtyczkę są przechowywane lokalnie 
